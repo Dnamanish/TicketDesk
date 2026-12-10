@@ -419,23 +419,6 @@ Ensure the Axios configuration in `frontend/src/services/api.js` points to the c
 
 ---
 
-## Environment Variables
-
-Example configuration:
-
-```env
-PORT=5000
-MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_secret_key
-CLIENT_URL=http://localhost:5173
-```
-
-Use the exact variable names expected by the backend code.
-
-**Security:** Never commit `.env` files, database credentials, or JWT secrets to GitHub. Configure production environment variables through the hosting provider.
-
----
-
 ## Testing
 
 The application has been manually tested using PowerShell HTTP requests.

@@ -15,7 +15,7 @@ const app = express();
 
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: ["http://localhost:5173", "https://ticket-desk-eta.vercel.app"],
     credentials: true,
   }),
 );
@@ -40,7 +40,6 @@ app.get("/api/admin/test", protect, adminOnly, (req, res) => {
 });
 
 app.use("/api/tickets", ticketRoutes);
-
 
 const PORT = process.env.PORT || 5000;
 
